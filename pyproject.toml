@@ -1,0 +1,77 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "discharge-ai"
+version = "0.1.0"
+description = "Agentic AI System for Automated Discharge Summaries (FA5 Capstone)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Proprietary" }
+authors = [{ name = "FA5 Capstone Team" }]
+dependencies = [
+    "pydantic>=2.0",
+    "pydantic-settings>=2.0",
+    "pyyaml>=6.0",
+    "python-dotenv>=1.0",
+    "httpx>=0.27",
+    "fastapi>=0.110",
+    "uvicorn>=0.27",
+    "fastmcp>=2.0,<4",
+    "pypdf>=4.0",
+    "boto3>=1.34",
+    "langchain-core>=0.3",
+    "langchain-aws>=0.2",
+    "fpdf2>=2.7",
+    "langgraph>=0.2",
+    "numpy>=1.26",
+    "faiss-cpu>=1.8",
+    "gradio>=4.0,<6",
+    "streamlit>=1.32,<2",
+    "pandas>=2.0",
+    "langfuse>=2.0,<4",
+    "pytest>=8.0",
+    "pytest-asyncio>=0.23",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.23",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "phase1: Phase 01 skeleton tests",
+    "phase2: Phase 02 config tests",
+    "phase3: Phase 03 data seed tests",
+    "phase4: Phase 04 domain tests",
+    "phase5: Phase 05 Mock EHR tests",
+    "phase6: Phase 06 A2A common kit tests",
+    "phase7: Phase 07 Primary MCP bootstrap tests",
+    "phase8: Phase 08 Roots + Watcher tests",
+    "phase9: Phase 09 MCP Resources + Prompts tests",
+    "phase10: Phase 10 Clinical Data Harvester tests",
+    "phase11: Phase 11 Lang Bridge + Sampling tests",
+    "phase12: Phase 12 Rules Engine + Elicitation tests",
+    "phase13: Phase 13 EHR Validation Tool tests",
+    "phase14: Phase 14 Clinical Insight Reporter tests",
+    "phase15: Phase 15 Secondary MCP Analytics tests",
+    "phase16: Phase 16 Discharge Monitor Agent tests",
+    "phase17: Phase 17 Clinical Extractor Agent tests",
+    "phase18: Phase 18 Clinical Normalizer Agent tests",
+    "phase19: Phase 19 Clinical Validator Agent tests",
+    "phase20: Phase 20 Summary Generator Agent tests",
+    "phase21: Phase 21 Clinical RAG Agent tests",
+    "phase22: Phase 22 Host Orchestrator tests",
+    "phase23: Phase 23 HITL Streamlit Dashboard tests",
+    "phase24: Phase 24 RAI Guardrails + LangFuse tests",
+    "phase25: Phase 25 Local Multi-Process Lab Runner tests",
+    "phase26: Phase 26 E2E Fixture Matrix & Final Acceptance tests",
+    "live: Live AWS Bedrock / real-network integration tests (no LLM mocks)",
+]

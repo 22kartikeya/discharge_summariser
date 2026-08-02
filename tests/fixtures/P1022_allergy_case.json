@@ -1,0 +1,38 @@
+{
+  "patient_id": "P1022",
+  "patient_name": "Daan Bakker",
+  "age": 56,
+  "gender": "M",
+  "address": "Kerkstraat 12, 1011 PA Amsterdam",
+  "admission_date": "2026-05-26",
+  "discharge_date": "2026-05-30",
+  "ward": "3B",
+  "bed_no": "14",
+  "attending_physician": "Dr. Jansen",
+  "consulting_doctors": ["Dr. Jansen"],
+  "discharge_ok": true,
+  "discharge_diagnosis": ["Community-acquired pneumonia (J18.9)"],
+  "allergies": ["Penicilline"],
+  "medications": [
+    {
+      "name": "Amoxicilline",
+      "strength": "500 mg",
+      "frequency": "TID",
+      "route": "ORAL"
+    },
+    {
+      "name": "Paracetamol",
+      "strength": "500 mg",
+      "frequency": "q6h PRN",
+      "route": "ORAL"
+    }
+  ],
+  "follow_up_appointment": "Controle bij de huisarts op 2026-06-12",
+  "discharge_instructions": "Volledige kuur afmaken. Bij koorts terugkomen.",
+  "bill": {
+    "bill_id": "FACT-2026-1022",
+    "payment_status": "PAID",
+    "total_amount": 2530.98,
+    "currency": "EUR"
+  }
+}

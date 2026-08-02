@@ -1,0 +1,26 @@
+{
+  "patient_id": "P1019",
+  "patient_name": "Thomas Wright",
+  "age": 62,
+  "gender": "M",
+  "address": "14 Oak Lane, Springfield",
+  "admission_date": "2026-05-20",
+  "discharge_date": "2026-05-25",
+  "ward": "2A",
+  "bed_no": "7",
+  "attending_physician": "Dr. Sarah Chen, MD",
+  "consulting_doctors": ["Dr. Chen (Endocrinology)"],
+  "discharge_ok": true,
+  "discharge_diagnosis": ["Type 2 diabetes mellitus (E11.9)"],
+  "allergies": ["NKDA"],
+  "medications": [
+    {
+      "name": "Metformin",
+      "strength": "500 mg",
+      "frequency": "BID",
+      "route": "ORAL"
+    }
+  ],
+  "follow_up_appointment": "Endocrinology follow-up on 2026-06-20",
+  "discharge_instructions": "Monitor blood sugar; low-salt diet; return for fever or chest pain."
+}

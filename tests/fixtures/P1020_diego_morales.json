@@ -1,0 +1,34 @@
+{
+  "patient_id": "P1020",
+  "patient_name": "Diego Morales",
+  "age": 58,
+  "gender": "M",
+  "address": null,
+  "admission_date": "2026-05-18",
+  "discharge_date": "2026-05-23",
+  "ward": "2B",
+  "bed_no": "4",
+  "attending_physician": "Dr. Elena Ruiz, MD",
+  "consulting_doctors": ["Dr. Ruiz (Endocrinology)"],
+  "language": "es",
+  "discharge_ok": true,
+  "discharge_diagnosis": [
+    "Diabetes mellitus tipo 2 (E11.9)",
+    "Hipertensión (I10)"
+  ],
+  "allergies": [],
+  "medications": [
+    {"name": "Metformina", "strength": "500 mg", "frequency": "BID", "route": "ORAL"},
+    {"name": "Lisinopril", "strength": "10 mg", "frequency": "QD", "route": "ORAL"},
+    {"name": "Atorvastatina", "strength": "20 mg", "frequency": "QHS", "route": "ORAL"},
+    {"name": "Aspirina", "strength": "81 mg", "frequency": "QD", "route": "ORAL"}
+  ],
+  "follow_up_appointment": "Control de Endocrinología en 30 días",
+  "discharge_instructions": "Continuar Metformina. Dieta baja en sal. Controlar glucemia.",
+  "bill": {
+    "bill_id": "FACT-2026-1020",
+    "payment_status": "PAID",
+    "total_amount": 1680.0,
+    "currency": "EUR"
+  }
+}

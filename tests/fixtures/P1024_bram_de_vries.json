@@ -1,0 +1,39 @@
+{
+  "patient_id": "P1024",
+  "patient_name": "Bram de Vries",
+  "age": 55,
+  "gender": "M",
+  "address": "Wilhelminastraat 8, 3011 Rotterdam",
+  "admission_date": "2026-05-24",
+  "discharge_date": "2026-05-29",
+  "ward": "3A",
+  "bed_no": "9",
+  "attending_physician": "Dr. de Boer",
+  "consulting_doctors": ["Dr. de Boer"],
+  "language": "nl",
+  "discharge_ok": true,
+  "discharge_diagnosis": ["Community-acquired pneumonia (J18.9)"],
+  "allergies": ["Penicilline"],
+  "medications": [
+    {
+      "name": "Amoxicilline",
+      "strength": "500 mg",
+      "frequency": "TID",
+      "route": "ORAL"
+    },
+    {
+      "name": "Paracetamol",
+      "strength": "500 mg",
+      "frequency": "q6h PRN",
+      "route": "ORAL"
+    }
+  ],
+  "follow_up_appointment": "Controle bij de huisarts op 2026-06-10",
+  "discharge_instructions": "Kuur afmaken. Bij koorts terugkomen.",
+  "bill": {
+    "bill_id": "FACT-2026-1024",
+    "payment_status": "PAID",
+    "total_amount": 2410.5,
+    "currency": "EUR"
+  }
+}

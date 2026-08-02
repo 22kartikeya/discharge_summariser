@@ -1,0 +1,119 @@
+{
+  "patient_id": "P1019",
+  "patient_name": "Thomas Wright",
+  "trace_id": "9722793f-ee58-40ad-b0e8-c9acc2550623-validate",
+  "generated_at": "2026-08-02T18:16:50.691608+00:00",
+  "rules_version": "bd89956ef22b1986200fd91af67d91268da0bbad692024ce3d5cb5084c021a47",
+  "case": {
+    "patient_id": "P1019",
+    "patient_name": "Thomas Wright",
+    "age": 62,
+    "gender": "M",
+    "address": "14 Oak Lane, Springfield",
+    "admission_date": "2026-05-20",
+    "discharge_date": "2026-05-25",
+    "ward": "2A",
+    "bed_no": "7",
+    "attending_physician": "Dr. Sarah Chen, MD",
+    "consulting_doctors": [
+      "Dr. Chen (Endocrinology)"
+    ],
+    "discharge_diagnosis": [
+      "Type 2 diabetes mellitus (E11.9)",
+      "Hypertension (I10)"
+    ],
+    "medications": [
+      {
+        "sl_no": null,
+        "medicine_name": "Metformin",
+        "strength": "500 mg",
+        "dosage": null,
+        "frequency": "BID",
+        "route": "ORAL",
+        "period": null,
+        "remarks": null,
+        "total_quantity": null
+      },
+      {
+        "sl_no": null,
+        "medicine_name": "Lisinopril",
+        "strength": "10 mg",
+        "dosage": null,
+        "frequency": "QD",
+        "route": "ORAL",
+        "period": null,
+        "remarks": null,
+        "total_quantity": null
+      },
+      {
+        "sl_no": null,
+        "medicine_name": "Atorvastatin",
+        "strength": "20 mg",
+        "dosage": null,
+        "frequency": "QHS",
+        "route": "ORAL",
+        "period": null,
+        "remarks": null,
+        "total_quantity": null
+      },
+      {
+        "sl_no": null,
+        "medicine_name": "Aspirin",
+        "strength": "81 mg",
+        "dosage": null,
+        "frequency": "QD",
+        "route": "ORAL",
+        "period": null,
+        "remarks": null,
+        "total_quantity": null
+      }
+    ],
+    "allergies": [
+      "NKDA"
+    ],
+    "follow_up_appointment": "Endocrinology follow-up within 30 days; recheck HbA1c in 3 months",
+    "discharge_instructions": "Continue Metformin and statin. Monitor blood sugar. Low-salt diet.",
+    "discharge_ok": true,
+    "service_line": null,
+    "source_language": null,
+    "translation_confidence": null,
+    "date_of_birth": null,
+    "documents": [],
+    "labs": [],
+    "bill": {
+      "bill_id": "BILL-2026-1019",
+      "hospital_name": null,
+      "billing_date": null,
+      "total_amount": 1500,
+      "currency": "USD",
+      "payment_status": "PAID",
+      "line_items": []
+    },
+    "raw_by_doc_type": {}
+  },
+  "validation_partial": {
+    "findings": [],
+    "discharge_blocked": false,
+    "missing_blocking": [],
+    "missing_soft": [],
+    "ehr_critical_count": 0,
+    "has_allergy_contradiction": false,
+    "elicit_result": null,
+    "rules_version": "bd89956ef22b1986200fd91af67d91268da0bbad692024ce3d5cb5084c021a47"
+  },
+  "findings": [],
+  "risk": {
+    "score": 0.0,
+    "level": "Low",
+    "hard_guardrails": [],
+    "recommendation_yaml": "Approve — Auto-release",
+    "recommendation_ui": "Approve",
+    "thresholds": {
+      "low_max": 2.0,
+      "medium_max": 8.0
+    },
+    "breakdown": []
+  },
+  "discharge_blocked": false,
+  "recommendation": "Approve — Auto-release"
+}

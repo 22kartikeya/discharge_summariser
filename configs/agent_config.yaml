@@ -1,0 +1,63 @@
+# FA5 Discharge AI — agent / service configuration
+# Env vars override these defaults (see .env.example).
+
+project:
+  name: discharge-ai
+  # PROJECT_ROOT env overrides; empty = auto-detect from package location
+  roots_subdir: data/input
+
+bind:
+  host: "127.0.0.1"
+
+ports:
+  mock_ehr: 8050
+  mcp_primary: 8200
+  agent_extractor: 8100
+  agent_validator: 8101
+  agent_normalizer: 8102
+  agent_monitor: 8103
+  agent_summary: 8104
+  agent_rag: 8105
+  host_orchestrator: 8083
+  hitl_dashboard: 8501
+
+urls:
+  # Overridable via EHR_BASE_URL / MCP_PRIMARY_URL env vars
+  ehr_base_url: "http://127.0.0.1:8050"
+  mcp_primary_url: "http://127.0.0.1:8200/clinicaltools"
+  push_webhook_url: "http://127.0.0.1:8083/push"
+
+paths:
+  data_input: data/input
+  data_reports: data/reports
+  data_vector_db: data/vector_db
+  data_sessions: data/sessions
+  data_hitl: data/hitl
+  rules_yaml: configs/rules.yaml
+  prompts_yaml: configs/prompts.yaml
+
+auth:
+  # Must set AGENT_AUTH_TOKEN in .env for real runs
+  header_name: X-Agent-Auth-Token
+
+llm:
+  mode: live  # mock | live — overridden by LLM_MODE env
+  primary_model: nova-lite
+  fallback_model: command-r-plus
+  # Bedrock IDs live in env (BEDROCK_*_MODEL_ID); hints above map to them
+  embedding_model: cohere.embed-english-v3
+  timeout_seconds: 60
+
+timeouts:
+  a2a_seconds: 120
+  mcp_seconds: 60
+  ehr_seconds: 15
+
+langfuse:
+  enabled: false
+  host: ""
+  public_key: ""
+  secret_key: ""
+
+ocr:
+  tesseract_enabled: false

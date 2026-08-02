@@ -1,0 +1,49 @@
+# FA5 Table 2 — MCP Prompts (placeholder bodies; filled when agents are built)
+
+prompts:
+  discharge-extraction-prompt:
+    description: Extract structured clinical fields from discharge/lab/bill text.
+    parameters:
+      - language
+      - doc_types
+    template: |
+      You are a clinical data extractor.
+      Source language hint: {{language}}
+      Document types: {{doc_types}}
+      Extract all available clinical fields into structured JSON.
+
+  ehr-cross-validation-prompt:
+    description: Cross-validate extracted case against EHR chart.
+    parameters:
+      - patient_id
+    template: |
+      Cross-validate patient {{patient_id}} discharge data against the EHR chart.
+      Flag allergies, medication, diagnosis, follow-up, lab, approval, and billing issues.
+
+  abbreviation-normalization-prompt:
+    description: Expand medical abbreviations and normalize clinical language.
+    parameters:
+      - source_language
+    template: |
+      Source language: {{source_language}}
+      Expand medical abbreviations and normalize clinical wording to clear English.
+
+  summary-generation-prompt:
+    description: Generate a patient-friendly discharge summary.
+    parameters:
+      - risk_level
+      - audience
+    template: |
+      Audience: {{audience}}
+      Risk level: {{risk_level}}
+      Write a clear, patient-friendly discharge summary in plain English.
+      Sections: patient → medications → labs → bill → instructions.
+
+  rag-answer-prompt:
+    description: Answer clinical questions grounded only in retrieved context.
+    parameters:
+      - context_length
+    template: |
+      Use only the provided context (max ~{{context_length}} tokens).
+      If the answer is not in the context, reply exactly:
+      I don't know — this information is not available in the patient records.

@@ -1,0 +1,33 @@
+{
+  "patient_id": "P1023",
+  "patient_name": "Grace Bennett",
+  "age": 47,
+  "gender": "F",
+  "address": "88 Maple Avenue, Riverton",
+  "admission_date": "2026-05-22",
+  "discharge_date": "2026-05-27",
+  "ward": "1A",
+  "bed_no": "3",
+  "attending_physician": "Dr. Priya Shah, MD",
+  "consulting_doctors": ["Dr. Shah (Endocrinology)"],
+  "discharge_ok": true,
+  "discharge_diagnosis": [
+    "Type 2 diabetes mellitus (E11.9)",
+    "Hypertension (I10)"
+  ],
+  "allergies": [],
+  "medications": [
+    {"name": "Metformin", "strength": "500 mg", "frequency": "BID", "route": "ORAL"},
+    {"name": "Lisinopril", "strength": "10 mg", "frequency": "QD", "route": "ORAL"},
+    {"name": "Atorvastatin", "strength": "20 mg", "frequency": "QHS", "route": "ORAL"},
+    {"name": "Aspirin", "strength": "81 mg", "frequency": "QD", "route": "ORAL"}
+  ],
+  "follow_up_appointment": "Endocrinology follow-up within 30 days",
+  "discharge_instructions": "Continue home meds. Low-salt diet. Recheck HbA1c in 3 months.",
+  "bill": {
+    "bill_id": "BILL-2026-1023",
+    "payment_status": "PAID",
+    "total_amount": 1420.0,
+    "currency": "USD"
+  }
+}

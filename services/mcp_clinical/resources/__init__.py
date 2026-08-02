@@ -1,0 +1,1 @@
+"""MCP clinical resources package."""

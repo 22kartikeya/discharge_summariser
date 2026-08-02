@@ -1,0 +1,119 @@
+{
+  "patient_id": "P1020",
+  "patient_name": "Diego Morales",
+  "trace_id": "b791322e-010c-4558-b339-787077731b90",
+  "generated_at": "2026-08-02T18:38:11.748396+00:00",
+  "rules_version": "bd89956ef22b1986200fd91af67d91268da0bbad692024ce3d5cb5084c021a47",
+  "case": {
+    "patient_id": "P1020",
+    "patient_name": "Diego Morales",
+    "age": 58,
+    "gender": "M",
+    "address": "Mysore",
+    "admission_date": "2026-05-18",
+    "discharge_date": "2026-05-23",
+    "ward": "2B",
+    "bed_no": "4",
+    "attending_physician": "Dr. Elena Ruiz, MD",
+    "consulting_doctors": [
+      "Dr. Ruiz (Endocrinology)"
+    ],
+    "discharge_diagnosis": [
+      "Diabetes mellitus tipo 2 (E11.9)",
+      "Hipertensión (I10)"
+    ],
+    "medications": [
+      {
+        "sl_no": null,
+        "medicine_name": "Metformina",
+        "strength": "500 mg",
+        "dosage": null,
+        "frequency": "BID",
+        "route": "ORAL",
+        "period": null,
+        "remarks": null,
+        "total_quantity": null
+      },
+      {
+        "sl_no": null,
+        "medicine_name": "Lisinopril",
+        "strength": "10 mg",
+        "dosage": null,
+        "frequency": "QD",
+        "route": "ORAL",
+        "period": null,
+        "remarks": null,
+        "total_quantity": null
+      },
+      {
+        "sl_no": null,
+        "medicine_name": "Atorvastatina",
+        "strength": "20 mg",
+        "dosage": null,
+        "frequency": "QHS",
+        "route": "ORAL",
+        "period": null,
+        "remarks": null,
+        "total_quantity": null
+      },
+      {
+        "sl_no": null,
+        "medicine_name": "Aspirina",
+        "strength": "81 mg",
+        "dosage": null,
+        "frequency": "QD",
+        "route": "ORAL",
+        "period": null,
+        "remarks": null,
+        "total_quantity": null
+      }
+    ],
+    "allergies": [
+      "Soya"
+    ],
+    "follow_up_appointment": "Control de Endocrinología en 30 días",
+    "discharge_instructions": "Continuar Metformina. Dieta baja en sal. Controlar glucemia.",
+    "discharge_ok": true,
+    "service_line": null,
+    "source_language": "es",
+    "translation_confidence": null,
+    "date_of_birth": null,
+    "documents": [],
+    "labs": [],
+    "bill": {
+      "bill_id": "FACT-2026-1020",
+      "hospital_name": null,
+      "billing_date": null,
+      "total_amount": 1680.0,
+      "currency": "EUR",
+      "payment_status": "PAID",
+      "line_items": []
+    },
+    "raw_by_doc_type": {}
+  },
+  "validation_partial": {
+    "findings": [],
+    "discharge_blocked": false,
+    "missing_blocking": [],
+    "missing_soft": [],
+    "ehr_critical_count": 0,
+    "has_allergy_contradiction": false,
+    "elicit_result": null,
+    "rules_version": "bd89956ef22b1986200fd91af67d91268da0bbad692024ce3d5cb5084c021a47"
+  },
+  "findings": [],
+  "risk": {
+    "score": 0.0,
+    "level": "Low",
+    "hard_guardrails": [],
+    "recommendation_yaml": "Approve — Auto-release",
+    "recommendation_ui": "Approve",
+    "thresholds": {
+      "low_max": 2.0,
+      "medium_max": 8.0
+    },
+    "breakdown": []
+  },
+  "discharge_blocked": false,
+  "recommendation": "Approve — Auto-release"
+}

@@ -1,0 +1,33 @@
+{
+  "patient_id": "P1019",
+  "patient_name": "Thomas Wright",
+  "age": 62,
+  "gender": "M",
+  "address": "14 Oak Lane, Springfield",
+  "admission_date": "2026-05-20",
+  "discharge_date": "2026-05-25",
+  "ward": "2A",
+  "bed_no": "7",
+  "attending_physician": "Dr. Sarah Chen, MD",
+  "consulting_doctors": ["Dr. Chen (Endocrinology)"],
+  "discharge_ok": true,
+  "discharge_diagnosis": [
+    "Type 2 diabetes mellitus (E11.9)",
+    "Hypertension (I10)"
+  ],
+  "allergies": [],
+  "medications": [
+    {"name": "Metformin", "strength": "500 mg", "frequency": "BID", "route": "ORAL"},
+    {"name": "Lisinopril", "strength": "10 mg", "frequency": "QD", "route": "ORAL"},
+    {"name": "Atorvastatin", "strength": "20 mg", "frequency": "QHS", "route": "ORAL"},
+    {"name": "Aspirin", "strength": "81 mg", "frequency": "QD", "route": "ORAL"}
+  ],
+  "follow_up_appointment": "Endocrinology follow-up within 30 days; recheck HbA1c in 3 months",
+  "discharge_instructions": "Continue Metformin and statin. Monitor blood sugar. Low-salt diet.",
+  "bill": {
+    "bill_id": "BILL-2026-1019",
+    "payment_status": "PAID",
+    "total_amount": 1500,
+    "currency": "USD"
+  }
+}
